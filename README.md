@@ -32,7 +32,6 @@
 </a>
 
 -->
-[![committers.top badge](https://user-badge.committers.top/uzbekistan/codesbyumar.svg)](https://user-badge.committers.top/uzbekistan/codesbyumar)
 
 [![committers.top badge](https://org-badge.committers.top/uzbekistan/codesbyumar.svg)](https://org-badge.committers.top/uzbekistan/codesbyumar)
 
